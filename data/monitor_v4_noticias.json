@@ -1,0 +1,135 @@
+{
+    "version_esquema": "4.0.0-pwa",
+    "ultima_actualizacion": "2026-12-14T21:00:00-03:00",
+    "jurisdiccion": "La Rioja, Argentina",
+    "total_sitios_activos": 53,
+    "total_notas": 2,
+    "versiones_disponibles": [
+      {
+        "version": "2026-12-14T21:00:00-03:00",
+        "fecha": "2026-12-14T21:00:00-03:00",
+        "sitios_procesados": 53,
+        "notas_totales": 2,
+        "notas_nuevas": 2,
+        "adjuntos_detectados": 1
+      }
+    ],
+    "contenidos_vinculados": [
+      {
+        "id": "v4-vinc-pol",
+        "taxonomia": "Política y Gestión",
+        "fecha_generacion": "2026-12-14T21:00:00-03:00",
+        "titulo_original": "Síntesis Cross-Canal · Política y Gestión (La Rioja)",
+        "copete": "Panorama inicial articulado entre canales oficiales y medios provinciales de La Rioja.",
+        "cuerpo_original": "Consolidación de novedades institucionales y normativas de la Provincia de La Rioja. Ejecute el workflow en GitHub Actions para poblar en vivo los 53 canales.",
+        "etiquetas_vinculadas": [
+          "gestión",
+          "gobierno",
+          "larioja"
+        ],
+        "fuentes_cruzadas": [
+          {
+            "id_nota": "v4-seed-01",
+            "titulo": "Portal Oficial del Gobierno de la Provincia de La Rioja",
+            "fuente": "Portal Oficial Gobierno de La Rioja",
+            "categoria": "Entidades e Instituciones Gubernamentales",
+            "enlace": "https://larioja.gob.ar/",
+            "tipo_recurso": "HTML"
+          }
+        ]
+      },
+      {
+        "id": "v4-vinc-nor",
+        "taxonomia": "Normativa y Datos Oficiales",
+        "fecha_generacion": "2026-12-14T21:00:00-03:00",
+        "titulo_original": "Síntesis Cross-Canal · Normativa y Datos Oficiales (La Rioja)",
+        "copete": "Monitoreo de publicaciones oficiales, estadísticas y cartografía provincial.",
+        "cuerpo_original": "Seguimiento de decretos, leyes, licitaciones y datasets abiertos de organismos de La Rioja.",
+        "etiquetas_vinculadas": [
+          "estadística",
+          "datos",
+          "normativa"
+        ],
+        "fuentes_cruzadas": [
+          {
+            "id_nota": "v4-seed-02",
+            "titulo": "Series Estadísticas e Indicadores Provinciales - DGESySI",
+            "fuente": "Dirección General de Estadística y Sistemas de Información (DGESySI)",
+            "categoria": "Entidades e Instituciones Gubernamentales",
+            "enlace": "https://estadistica.larioja.gob.ar/",
+            "tipo_recurso": "CSV"
+          }
+        ]
+      }
+    ],
+    "archivos_detectados": [
+      {
+        "url": "https://estadistica.larioja.gob.ar/",
+        "extension": "CSV",
+        "nombre_archivo": "indicadores_larioja.csv",
+        "extracto": "Portal de series estadísticas y datos abiertos provinciales",
+        "fuente": "Dirección General de Estadística y Sistemas de Información (DGESySI)",
+        "nota_titulo": "Series Estadísticas e Indicadores Provinciales - DGESySI"
+      }
+    ],
+    "estado_fuentes": [],
+    "notas": [
+      {
+        "id": "v4-seed-01",
+        "titulo": "Portal Oficial del Gobierno de la Provincia de La Rioja",
+        "copete": "Canal institucional central con comunicaciones oficiales, programas y gestión provincial.",
+        "cuerpo": "El Portal Oficial del Gobierno de la Provincia de La Rioja concentra las novedades de ministerios, secretarías y programas ejecutivos de toda la jurisdicción. Al ejecutar el workflow de GitHub Actions se actualizarán automáticamente las notas de los 53 canales.",
+        "imagen": "",
+        "enlace": "https://larioja.gob.ar/",
+        "fuente_id": "lr-gob-01",
+        "fuente": "Portal Oficial Gobierno de La Rioja",
+        "categoria": "Entidades e Instituciones Gubernamentales",
+        "subtipo": "Poder Ejecutivo Provincial",
+        "localidad": "La Rioja Capital",
+        "origen_extraccion": "Crawl Web",
+        "tipo_recurso": "HTML",
+        "taxonomia": "Política y Gestión",
+        "etiquetas": [
+          "gestión",
+          "gobierno",
+          "ministerios"
+        ],
+        "adjuntos": [],
+        "fecha_publicacion": "2026-12-14T21:00:00-03:00",
+        "fecha_recoleccion": "2026-12-14T21:00:00-03:00",
+        "version_corrida": "2026-12-14T21:00:00-03:00"
+      },
+      {
+        "id": "v4-seed-02",
+        "titulo": "Series Estadísticas e Indicadores Provinciales - DGESySI",
+        "copete": "Acceso a cuadros estadísticos, censos, informes socioeconómicos y datasets oficiales de La Rioja.",
+        "cuerpo": "La Dirección General de Estadística y Sistemas de Información publica series de precios, empleo, demografía y actividad económica provincial en formatos abiertos y planillas descargables.",
+        "imagen": "",
+        "enlace": "https://estadistica.larioja.gob.ar/",
+        "fuente_id": "lr-gob-08",
+        "fuente": "Dirección General de Estadística y Sistemas de Información (DGESySI)",
+        "categoria": "Entidades e Instituciones Gubernamentales",
+        "subtipo": "Estadísticas y Datos Abiertos",
+        "localidad": "La Rioja Capital",
+        "origen_extraccion": "Crawl Web",
+        "tipo_recurso": "CSV",
+        "taxonomia": "Normativa y Datos Oficiales",
+        "etiquetas": [
+          "estadística",
+          "datos",
+          "indicadores"
+        ],
+        "adjuntos": [
+          {
+            "url": "https://estadistica.larioja.gob.ar/",
+            "extension": "CSV",
+            "nombre_archivo": "indicadores_larioja.csv",
+            "extracto": "Portal de series estadísticas y datos abiertos provinciales"
+          }
+        ],
+        "fecha_publicacion": "2026-12-14T21:00:00-03:00",
+        "fecha_recoleccion": "2026-12-14T21:00:00-03:00",
+        "version_corrida": "2026-12-14T21:00:00-03:00"
+      }
+    ]
+  }
