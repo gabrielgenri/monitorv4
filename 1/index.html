@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="MonitorV4 LR" />
-  <title>MonitorV4 · Lector RSS & Crawl · La Rioja | Vista optimizada</title>
+  <title>MonitorV4</title>
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" type="image/svg+xml" href="../assets/icono_pwa_192px.svg" />
   <link rel="apple-touch-icon" href="../assets/icono_pwa_192px.svg" />
@@ -273,28 +273,24 @@
   <header>
     <div class="top-bar">
       <div class="brand">
-        <div class="brand-icon">RSS</div>
+        <div class="brand-icon">PWA</div>
         <div>
-          <h1>MonitorV4 PWA · La Rioja</h1>
+          <h1>MonitorV4</h1>
           <small id="meta-status">Sincronizando catálogo y notas...</small>
         </div>
       </div>
       <div class="header-actions">
         <span id="net-badge" class="status-pill online">● En línea</span>
-        <button id="btn-install-pwa" class="icon-btn install">+ Instalar App</button>
+        <button id="btn-install-pwa" class="icon-btn install">+ Instalar</button>
         <button id="btn-sync-now" class="icon-btn" title="Recargar datos JSON">↻ Sincronizar</button>
         <button id="btn-theme" class="icon-btn" title="Cambiar tema claro/oscuro">◐ Tema</button>
       </div>
     </div>
     <nav class="tabs" role="tablist">
-       <button class="tab-btn" data-tab="notas" type="button">Notas</button>
-      <button class="tab-btn" data-tab="fuentes" type="button">Fuentes</button>
-      <button class="tab-btn" data-tab="vinculados" type="button">Vinculado</button>
-      <button class="tab-btn" data-tab="taxonomias" type="button">Etiquetas</button>
-      <button class="tab-btn active" data-tab="notas">Notas consolidadas</button>
-      <button class="tab-btn" data-tab="vinculado">Síntesis cross-canal</button>
+           <button class="tab-btn active" data-tab="notas">Notas</button>
+      <button class="tab-btn" data-tab="vinculado">Síntesis</button>
       <button class="tab-btn" data-tab="taxonomias">Taxonomías y etiquetas</button>
-      <button class="tab-btn" data-tab="fuentes">Canales RSS y fuentes (CRUD)</button>
+      <button class="tab-btn" data-tab="fuentes">Canales (CRUD)</button>
     </nav>
   </header>
 
@@ -302,7 +298,7 @@
     <div id="warnings-box"></div>
 
     <section class="kpi-strip">
-      <div class="kpi-box"><strong id="kpi-notas">0</strong><span>Notas consolidadas</span></div>
+      <div class="kpi-box"><strong id="kpi-notas">0</strong><span>Notas</span></div>
       <div class="kpi-box"><strong id="kpi-no-leidas">0</strong><span>Sin leer (local)</span></div>
       <div class="kpi-box"><strong id="kpi-fuentes">0</strong><span>Fuentes activas</span></div>
       <div class="kpi-box"><strong id="kpi-adjuntos">0</strong><span>Datasets / Adjuntos</span></div>
