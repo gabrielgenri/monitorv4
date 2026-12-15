@@ -530,8 +530,8 @@
       const avisos = [];
 
       const [resFuentes, resNoticias] = await Promise.allSettled([
-        fetch(`./data/monitor_v4_fuentes.json${qs}`),
-        fetch(`./data/monitor_v4_noticias.json${qs}`)
+        fetch(`../data/monitor_v4_fuentes.json${qs}`),
+        fetch(`../data/monitor_v4_noticias.json${qs}`)
       ]);
 
       if (resFuentes.status === "fulfilled" && resFuentes.value.ok) {
@@ -545,13 +545,13 @@
           } catch (e) {}
         }
       } else {
-        avisos.push("No se pudo cargar ./data/monitor_v4_fuentes.json. Verifica la ruta en tu repositorio.");
+        avisos.push("No se pudo cargar ../data/monitor_v4_fuentes.json. Verifica la ruta en tu repositorio.");
       }
 
       if (resNoticias.status === "fulfilled" && resNoticias.value.ok) {
         noticiasData = await resNoticias.value.json();
       } else {
-        avisos.push("No se pudo cargar ./data/monitor_v4_noticias.json. Ejecuta el workflow de GitHub Actions.");
+        avisos.push("No se pudo cargar ../data/monitor_v4_noticias.json. Ejecuta el workflow de GitHub Actions.");
       }
 
       if (avisos.length) {
